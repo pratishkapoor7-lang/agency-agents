@@ -1,0 +1,1 @@
+../../support/support-legal-compliance-checker.md

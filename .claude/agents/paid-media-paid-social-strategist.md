@@ -1,0 +1,1 @@
+../../paid-media/paid-media-paid-social-strategist.md

@@ -1,0 +1,1 @@
+../../paid-media/paid-media-tracking-specialist.md

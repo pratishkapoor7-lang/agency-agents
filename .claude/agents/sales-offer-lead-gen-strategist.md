@@ -1,0 +1,1 @@
+../../sales/sales-offer-lead-gen-strategist.md

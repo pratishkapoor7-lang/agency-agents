@@ -1,0 +1,1 @@
+../../specialized/ma-integration-manager.md

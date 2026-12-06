@@ -1,0 +1,1 @@
+../../marketing/marketing-agentic-search-optimizer.md

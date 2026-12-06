@@ -1,0 +1,1 @@
+../../finance/finance-investment-researcher.md

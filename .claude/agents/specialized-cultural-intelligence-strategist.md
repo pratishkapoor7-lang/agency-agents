@@ -1,0 +1,1 @@
+../../specialized/specialized-cultural-intelligence-strategist.md

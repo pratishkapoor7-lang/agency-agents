@@ -1,0 +1,1 @@
+../../specialized/specialized-pricing-analyst.md

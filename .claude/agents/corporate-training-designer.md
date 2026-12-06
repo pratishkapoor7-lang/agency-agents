@@ -1,0 +1,1 @@
+../../specialized/corporate-training-designer.md

@@ -1,0 +1,1 @@
+../../game-development/godot/godot-gameplay-scripter.md
