@@ -1,0 +1,1 @@
+../../product/product-trend-researcher.md

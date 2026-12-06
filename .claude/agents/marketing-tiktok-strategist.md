@@ -1,0 +1,1 @@
+../../marketing/marketing-tiktok-strategist.md

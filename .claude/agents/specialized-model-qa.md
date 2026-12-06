@@ -1,0 +1,1 @@
+../../specialized/specialized-model-qa.md

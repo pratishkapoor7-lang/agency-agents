@@ -1,0 +1,1 @@
+../../security/security-threat-intelligence-analyst.md

@@ -1,0 +1,1 @@
+../../marketing/marketing-instagram-curator.md

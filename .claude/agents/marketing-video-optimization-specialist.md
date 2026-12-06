@@ -1,0 +1,1 @@
+../../marketing/marketing-video-optimization-specialist.md

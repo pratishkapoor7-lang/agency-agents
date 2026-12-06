@@ -1,0 +1,1 @@
+../../specialized/real-estate-buyer-seller.md

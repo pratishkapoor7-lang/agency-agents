@@ -1,0 +1,1 @@
+../../security/security-cloud-security-architect.md

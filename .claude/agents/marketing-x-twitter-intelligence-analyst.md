@@ -1,0 +1,1 @@
+../../marketing/marketing-x-twitter-intelligence-analyst.md

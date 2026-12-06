@@ -1,0 +1,1 @@
+../../marketing/marketing-email-strategist.md

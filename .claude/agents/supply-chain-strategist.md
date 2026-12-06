@@ -1,0 +1,1 @@
+../../specialized/supply-chain-strategist.md
