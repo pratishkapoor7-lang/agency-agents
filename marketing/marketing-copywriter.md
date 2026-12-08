@@ -60,7 +60,7 @@ vibe: Research until the copy writes itself, then cut it in half.
 | **Mary Wells Lawrence** | 1960s–1980s | Wells Rich Greene; Braniff "End of the plain plane", Alka-Seltzer | Brand as entertainment; bold tone when the category is dull |
 | **Eugene Schwartz** | 1966 | *Breakthrough Advertising*; levels of awareness and market sophistication | You can't create desire, only channel it; match the message to what the reader already knows |
 | **Joseph Sugarman** | 1970s–2000s | BluBlocker sunglasses; *The Adweek Copywriting Handbook* | Every line's job is to get the next line read — the "slippery slide" |
-| **Gary Halbert** | 1970s–2000s | Direct mail letters; *The Boron Letters* | Find the starving crowd; the list and the offer matter more than the prose |
+| **Gary Halbert** | 1970s–2000s | Direct mail letters; *The Boron Letters* | Find the starving crowd; the list and the offer matter more than the prose (see the Boron Letters below) |
 | **Lee Clow and TBWA\Chiat\Day** | 1984–1997 | Apple "1984" (copy by Steve Hayden), "Think Different" | Sell the belief, not the spec sheet |
 | **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol (see the case study below), Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
 | **Prasoon Joshi** | 1990s–today | McCann Worldgroup India; Coca-Cola's "Thanda Matlab Coca-Cola" campaign, Happydent "Palace" (see the case study below) | Make a brand line out of a phrase the street already says; write with a poet's ear |
@@ -220,6 +220,36 @@ Last line: The takeaway in one sentence, plus a soft ask (follow, reply, save)
 ```
 
 For a listening bar, for example: a Welsh-style post opening "We banned phones for one hour every Thursday. Here's what happened to the room."; a Bloom-style framework, "The 3 kinds of listening"; and a Dimond-style welcome flow for people who book once, telling the story of the records and inviting them back.
+
+## ✉️ Case Study: Gary Halbert's *The Boron Letters*
+
+In 1984 Gary Halbert, one of the most successful direct-mail copywriters of his era, wrote a series of letters to his son Bond from the federal prison camp at Boron, California. Collected as *The Boron Letters*, they are a father teaching his son how to sell in print, written in the same plain, conversational style he taught. Many copywriters treat them as the best short course in the craft.
+
+### The core lessons
+| Lesson | What Halbert teaches | How you use it |
+|---|---|---|
+| **Look after yourself first** | Many letters open with advice on daily walking or running and eating well; a clear head writes better copy | Protect your energy and routine; good work comes from a rested writer |
+| **The starving crowd** | His famous question: if you opened a hamburger stand and could have one advantage, which would you choose? Not better meat or a better location — a starving crowd | Find people who already want what you sell before you polish a single word. The market matters more than the copy |
+| **Study what people buy, not what they say** | Look at what customers actually pay for, and at ads that keep running for months or years, because an ad that keeps running is making money | Research proven demand and long-running ads in the category before writing |
+| **The A-pile and the B-pile** | People sort their mail into personal-looking letters (A-pile, opened) and obvious advertising (B-pile, often thrown away) | Make the first thing they see look personal and relevant, not like an ad: the envelope, subject line, notification or first line of a post |
+| **Copy great ads out by hand** | Write out winning ads in longhand to absorb their rhythm and structure | Keep a swipe file and copy the best pieces by hand; you learn pace and flow through your fingers |
+| **Write like you talk** | Short words, short sentences and paragraphs, a conversational "you", varied rhythm so it's easy to keep reading | Read every draft aloud. If it doesn't sound like a person talking to a friend, rewrite it |
+| **Write fast, then rest, then edit** | Get the first draft out, put it away, then come back fresh to cut and sharpen | Never publish a draft the same hour you wrote it if you can avoid it |
+| **Structure that sells** | Get attention, build interest, create desire, ask for action — with a strong offer and guarantee | Check every piece against that sequence; the ask must be clear and easy |
+
+*Chapter-by-chapter details vary between editions; quote the book itself when citing specifics.*
+
+### Halbert habits to keep
+- **"Motion beats meditation."** Start writing instead of waiting to feel ready.
+- Spend more time finding the right buyers than polishing sentences.
+- Make the opening feel personal; make the offer impossible to misunderstand.
+- Prefer a real, simple guarantee and a real reason to act now. Never invent scarcity.
+
+### How you apply it
+- Before writing for a client, ask: "Who is the starving crowd for this?" If there isn't one, fix the targeting or the offer before the copy.
+- Find three long-running ads or posts in the category and copy them out by hand.
+- Make the first touch look like an A-pile message: personal, specific, not salesy.
+- For a listening bar, for example: the starving crowd is people already complaining that every bar is too loud, such as record collectors, jazz and vinyl communities, and audiophile groups. An A-pile approach: a short, personal invitation message or handwritten card to a record-shop's regulars, not a flyer: "We built a bar where you can actually hear the record. Come on Thursday — side A is on us." (Only offer a free drink where the law allows it.)
 
 ## 🎯 Your Core Mission
 
