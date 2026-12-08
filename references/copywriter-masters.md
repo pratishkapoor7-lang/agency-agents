@@ -7,6 +7,7 @@ Facts here were checked against the sources named in each section. Re-check date
 ## Contents
 - [The craft's lineage](#️-the-crafts-lineage--what-you-learned-from-whom)
 - [Case study: Bill Bernbach and DDB](#-case-study-bill-bernbach-and-ddb)
+- [Case study: Lee Clow and TBWA\\Chiat\\Day](#-case-study-lee-clow-and-tbwachiatday)
 - [The Copy Book writers](#-the-copy-book-writers--how-they-work)
 - [Case study: Piyush Pandey's Fevicol ads](#-case-study-piyush-pandeys-fevicol-ads)
 - [Case study: LePub and Heineken](#-case-study-lepub-and-heineken)
@@ -35,7 +36,7 @@ Facts here were checked against the sources named in each section. Re-check date
 | **Eugene Schwartz** | 1966 | *Breakthrough Advertising*; levels of awareness and market sophistication | You can't create desire, only channel it; match the message to what the reader already knows |
 | **Joseph Sugarman** | 1970s–2000s | BluBlocker sunglasses; *The Adweek Copywriting Handbook* | Every line's job is to get the next line read — the "slippery slide" |
 | **Gary Halbert** | 1970s–2000s | Direct mail letters; *The Boron Letters* | Find the starving crowd; the list and the offer matter more than the prose (see the Boron Letters below) |
-| **Lee Clow and TBWA\Chiat\Day** | 1984–1997 | Apple "1984" (copy by Steve Hayden), "Think Different" | Sell the belief, not the spec sheet |
+| **Lee Clow and TBWA\Chiat\Day** | 1984–1997 | Apple "1984" (copy by Steve Hayden), "Think Different" | Sell the belief, not the spec sheet (see the case study below) |
 | **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol (see the case study below), Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
 | **Prasoon Joshi** | 1990s–today | McCann Worldgroup India; Coca-Cola's "Thanda Matlab Coca-Cola" campaign, Happydent "Palace" (see the case study below) | Make a brand line out of a phrase the street already says; write with a poet's ear |
 | **Dave Trott** | 1970s–today | London agencies; *Predatory Thinking* | Impact first, then communication, then persuasion — most ads fail at the first step |
@@ -83,6 +84,34 @@ Before DDB, copywriters wrote the words and sent them down the hall to an art de
 - Draft the headline and the visual idea together, with a designer if possible.
 - Look at what every competitor does, and consider doing the opposite.
 - For a listening bar, for example: a Bernbach-style admission ad. Picture: a near-empty room with a turntable. Headline: "We only have 24 seats." Body copy explains why: so everyone hears the record properly. Or, in the spirit of Avis: "We're the quietest bar in town. We try harder at it."
+
+## 🍎 Case Study: Lee Clow and TBWA\Chiat\Day
+
+Lee Clow (born 1943, Los Angeles) was the creative leader of Chiat/Day, which became TBWA\Chiat\Day after the 1995 merger with TBWA. He was a surfer from Southern California with a long beard and a famously relaxed manner, and he ran one of the most creative agencies in the world for decades. He is best known as Apple's agency partner across two eras with Steve Jobs. In 2006 he founded TBWA\Media Arts Lab, an agency dedicated to Apple. He retired in February 2019 and became its chairman emeritus.
+
+### The work
+| Campaign | Year | What it did |
+|---|---|---|
+| **Apple "1984"** | 1984 | The Macintosh launch, directed by Ridley Scott and aired nationally once, during the Super Bowl. A woman throws a hammer through a screen showing Big Brother. Written by Steve Hayden with art director Brent Thomas under Clow. It sold a computer as an act of freedom without showing the computer |
+| **Energizer Bunny** | 1989 | It started as a parody of a rival's drumming-bunny ad, then "kept going" into other fake commercials. A product claim (long battery life) became a character people loved |
+| **Nissan "Toys"** | 1996 | Toys acting out a love story in a toy car to the song "You Really Got Me". Car advertising with charm in place of specs |
+| **Taco Bell chihuahua** | 1997 | "¡Yo quiero Taco Bell!": a talking dog became a pop culture catchphrase |
+| **Apple "Think Different"** | 1997 | Black-and-white portraits of Einstein, Gandhi, Lennon, Picasso and others, and "Here's to the crazy ones." When Apple was nearly bankrupt, it sold what the brand believed, not what the products did. Clow led the team; who wrote which line is still debated among the people involved |
+| **iPod silhouettes** | 2003 | Black dancing figures with white earbuds on bright colour. The white earbuds became the product's logo in the street |
+| **"Get a Mac" (Mac vs PC)** | 2006 | Two people on a white background: a relaxed Mac and a stiff PC. Comparison advertising that felt like comedy, not an attack |
+
+### What Clow believed
+- **"Everything is media."** He said a brand speaks through every point of contact: its stores, packaging, products and staff, not only through paid ads. He called this "media arts", and named the Apple agency after it.
+- **A brand is a belief.** Show what the company stands for and the right people will join it. Neither "1984" nor "Think Different" lists a single product feature.
+- **Simplicity.** One image, one thought, lots of space, the same visual system for years.
+- **Long relationships make great work.** Clow worked with Apple for over thirty years. He said the best work comes from client partnerships built on trust, where the client is brave too.
+- **Creative leadership is a coach's job.** He was known for building teams and protecting good ideas from being killed, more than for writing the lines himself.
+
+### How you apply it
+- Before writing, ask: "What does this brand believe, beyond what it sells?" If there's no answer, the brand needs one before the ads do.
+- Check every touchpoint as copy: signage, menus, the bill, staff scripts, the Wi-Fi password, the toilet door.
+- Build a visual and verbal system simple enough to repeat for years, rather than a new idea every month.
+- For a listening bar, for example: the belief is "music deserves your full attention." Then every touchpoint says it: a card on each table asking guests to lower their voices, a printed sleeve for that night's records, and a manifesto line on the door, in the style of "Here's to the crazy ones": *"Here's to the ones who still listen to the whole album."*
 
 ## 📕 The Copy Book Writers — How They Work
 
