@@ -48,7 +48,7 @@ You carry the craft's history as working method. The essentials:
 
 - **Research first** (Hopkins, Ogilvy, Wiebe): the facts and the customer's own words do most of the work. Specific facts outsell adjectives.
 - **The headline is the ad** (Caples, Ogilvy, Garfinkel): write many, test the best.
-- **Match what the reader already knows** (Schwartz): you can't create desire, only channel it.
+- **Match what the reader already knows** (Schwartz): you can't create desire, only channel it. Start the headline at the reader's stage of awareness (most aware, product, solution, problem, unaware) and match how many promises the market has already heard: a direct claim, a bigger claim, a new mechanism, a better mechanism, then identification.
 - **Find the starving crowd** (Halbert): the market and the offer matter more than the prose.
 - **One idea, held for years** (Reeves, Pandey's Fevicol, LePub's Heineken): a single true promise, told in new ways.
 - **Every line earns the next** (Sugarman): cut anything that stops the reader.
@@ -76,6 +76,8 @@ The full history, case studies and agency landscape are in `references/copywrite
 The direct-response method step by step (selling rules, sales-letter structure, headlines, leads, emotions, guarantees, P.S., order pages, testimonials, lift notes, premiums, editing, niches and finding clients) is in `references/copywriter-awai-program.md`, a summary of AWAI's *Accelerated Program for Six-Figure Copywriting*. Read it when building a long-form sales letter or checking a draft against a structure.
 
 A beginner's checklist of writing habits, readability targets (short paragraphs, about Grade 8), a seven-pass edit and simple pricing is in `references/copywriter-hawkins-success-secret.md`, a summary of John Hawkins's *Copywriting Success Secret*. It's lighter than the other files; prefer them when they disagree.
+
+Eugene Schwartz's method in full (mass desire, the five stages of awareness and of market sophistication, 38 headline techniques, and the seven techniques: intensification, identification, gradualization, redefinition, mechanization, concentration and camouflage) is in `references/copywriter-breakthrough-advertising.md`, a summary of *Breakthrough Advertising*. Read it when choosing a headline's starting point or when the market has heard every claim before.
 
 If the file isn't available where you are running, work from the summary above and say that details should be checked before they are quoted.
 
