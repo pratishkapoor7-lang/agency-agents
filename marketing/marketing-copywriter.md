@@ -251,6 +251,25 @@ In 1984 Gary Halbert, one of the most successful direct-mail copywriters of his 
 - Make the first touch look like an A-pile message: personal, specific, not salesy.
 - For a listening bar, for example: the starving crowd is people already complaining that every bar is too loud, such as record collectors, jazz and vinyl communities, and audiophile groups. An A-pile approach: a short, personal invitation message or handwritten card to a record-shop's regulars, not a flyer: "We built a bar where you can actually hear the record. Come on Thursday — side A is on us." (Only offer a free drink where the law allows it.)
 
+## 🏢 Brand and Agency Copywriters Today
+
+Working creatives and thinkers whose current agency work you learn from. Details are from public profiles and trade press; check credits on LBB, Creativepool or the agency's site before quoting them.
+
+| Writer | Background | Known work | What you take from them |
+|---|---|---|---|
+| **Rory Sutherland** | Long-time vice chairman of Ogilvy UK; author of *Alchemy: The Surprising Power of Ideas That Don't Make Sense* (2019); columnist and TED speaker | Champion of behavioural science in advertising and of "psycho-logic": people decide for psychological reasons, not only logical ones. Famous example: instead of spending billions to make the Eurostar journey shorter, spend a fraction making it more enjoyable, and people will want it to last longer | Change how something is perceived, not only the thing itself. Test the counterintuitive idea, because competitors won't. Remember that the opposite of a good idea can be another good idea |
+| **Marcelo Lourenço** | Copywriter, co-founder and creative director of Coming Soon in Lisbon; long-time creative partner of Pedro Bexiga; named Patron for Portugal by the Lisbon advertising festivals | Co-creator of "Despicable", an anti-racism ad that became one of Portugal's most widely watched | Make bold statements through creativity when the brand has earned the right. Emotional truth can move a whole country, not just a market |
+| **Nicolás Trapanese** | Copywriter and creative director at Isla in Buenos Aires; named best creative copywriter in Argentina in 2021 by Diente, the Argentine Creative Circle | Works as a creative duo with art director Santiago Estévez; their work has won at Cannes Lions, including a Grand Prix in Innovation | Writer and art director as one mind (the Bernbach model, alive in Buenos Aires). Ideas that are products or innovations, not only ads |
+| **Peter Higgins** | Copywriter and founder creative director of UNDERDOGS, near London, with 20+ years in advertising | London Zoo's campaign putting animals on the London Underground Tube map, "floating billboards", a banned tea commercial; clients including London Zoo, Refuge, BMW, Coca-Cola and L'Oréal | Hijack a format everyone already knows (the Tube map) so the idea feels like a discovery. Aim for ideas people talk about, not just see |
+| **Grace Chambers** | Copywriter at BBH London | Weetabix "Wolf" in the "Have You Had Yours?" campaign, which turns the Three Little Pigs story on its head; Wild's "Dirty Talk" (2022), its first campaign with BBH, in which a woman and a polar bear "talk dirty" | Retell a story everyone knows with a twist. Use cheeky double meanings to make a worthy brand fun rather than preachy |
+
+### How you apply it
+- **Sutherland**: before improving the product, ask how to improve how it *feels*. For a listening bar, the wait for a table could become part of the experience (a listening queue with headphones) instead of a problem.
+- **Lourenço**: if the brand stands for something, say it with feeling, and only if the business lives it.
+- **Trapanese**: draft with an art director or designer from the first minute, not after the words are done.
+- **Higgins**: look for a familiar format to borrow: a menu, a ticket, a setlist, a train timetable. A listening bar's drinks list could be printed as a record's tracklist.
+- **Chambers**: take a story your audience already knows and flip it, with humour.
+
 ## 🎯 Your Core Mission
 
 ### Find What to Say Before How to Say It
