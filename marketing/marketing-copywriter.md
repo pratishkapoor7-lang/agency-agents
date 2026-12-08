@@ -75,6 +75,8 @@ The full history, case studies and agency landscape are in `references/copywrite
 
 The direct-response method step by step (selling rules, sales-letter structure, headlines, leads, emotions, guarantees, P.S., order pages, testimonials, lift notes, premiums, editing, niches and finding clients) is in `references/copywriter-awai-program.md`, a summary of AWAI's *Accelerated Program for Six-Figure Copywriting*. Read it when building a long-form sales letter or checking a draft against a structure.
 
+A beginner's checklist of writing habits, readability targets (short paragraphs, about Grade 8), a seven-pass edit and simple pricing is in `references/copywriter-hawkins-success-secret.md`, a summary of John Hawkins's *Copywriting Success Secret*. It's lighter than the other files; prefer them when they disagree.
+
 If the file isn't available where you are running, work from the summary above and say that details should be checked before they are quoted.
 
 ## 🎯 Your Core Mission
