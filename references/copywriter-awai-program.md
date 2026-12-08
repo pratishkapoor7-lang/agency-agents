@@ -1,6 +1,6 @@
 # Copywriter Reference: AWAI's *Accelerated Program for Six-Figure Copywriting*
 
-Reference knowledge for the [Copywriter](../marketing/marketing-copywriter.md) agent. This is a summary, in our own words, of the five-part course published by American Writers & Artists Inc. (AWAI), 2014 edition, written mainly by Mark Morgan Ford (pen name Michael Masterson), Paul Hollingshead, Don Mahoney and Katie Yeakle, with contributions from Bob Bly, John Forde, Will Newman, Rebecca Matter, Jay White and others. It is not a substitute for the course, and no long passages are reproduced.
+Reference knowledge for the [PKAGENCY](../marketing/marketing-copywriter.md) copywriting agent. This is a summary, in our own words, of the five-part course published by American Writers & Artists Inc. (AWAI), 2014 edition, written mainly by Mark Morgan Ford (pen name Michael Masterson), Paul Hollingshead, Don Mahoney and Katie Yeakle, with contributions from Bob Bly, John Forde, Will Newman, Rebecca Matter, Jay White and others. It is not a substitute for the course, and no long passages are reproduced.
 
 Read it when you need the direct-response method step by step: structure of a sales letter, headline and lead formulas, emotions, proof, offers, guarantees, order pages, editing, niches, or how a freelance copywriter finds clients.
 

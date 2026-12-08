@@ -1,6 +1,6 @@
 # Copywriter Reference: John Hawkins, *Copywriting Success Secret* (2019)
 
-Reference knowledge for the [Copywriter](../marketing/marketing-copywriter.md) agent. This is a summary, in our own words, of a short self-published e-book (about 9,000 words, 20 brief chapters) by John Hawkins, an internet-marketing author. It is aimed at beginners writing web articles and sales pages.
+Reference knowledge for the [PKAGENCY](../marketing/marketing-copywriter.md) copywriting agent. This is a summary, in our own words, of a short self-published e-book (about 9,000 words, 20 brief chapters) by John Hawkins, an internet-marketing author. It is aimed at beginners writing web articles and sales pages.
 
 **How much weight to give it:** less than the other reference files. Most of its advice repeats what is covered in more depth in `copywriter-masters.md` and `copywriter-awai-program.md`. It cites no tests or campaigns, and some of its SEO and productivity advice is out of date (see the cautions below). Use it as a beginner's checklist, not as an authority to quote.
 

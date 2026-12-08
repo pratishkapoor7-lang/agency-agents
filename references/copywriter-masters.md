@@ -1,6 +1,6 @@
 # Copywriter Reference: The Masters, Case Studies and Agency Landscape
 
-Reference knowledge for the [Copywriter](../marketing/marketing-copywriter.md) agent. The agent keeps a short summary of these lessons in its own file and reads this one when it needs detail: citing a writer or campaign, writing in a particular master's style, or placing work in its agency context.
+Reference knowledge for the [PKAGENCY](../marketing/marketing-copywriter.md) copywriting agent. The agent keeps a short summary of these lessons in its own file and reads this one when it needs detail: citing a writer or campaign, writing in a particular master's style, or placing work in its agency context.
 
 Facts here were checked against the sources named in each section. Re-check dates, credits and figures before quoting them in published work.
 

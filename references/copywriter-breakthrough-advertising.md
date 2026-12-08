@@ -1,6 +1,6 @@
 # Copywriter Reference: Eugene Schwartz, *Breakthrough Advertising* (1966)
 
-Reference knowledge for the [Copywriter](../marketing/marketing-copywriter.md) agent. This is a summary, in our own words, of Eugene M. Schwartz's *Breakthrough Advertising* (first published 1966). Quotes are kept short. It is the source of the "stages of awareness" and "market sophistication" ideas that most modern copywriting teaching uses.
+Reference knowledge for the [PKAGENCY](../marketing/marketing-copywriter.md) copywriting agent. This is a summary, in our own words, of Eugene M. Schwartz's *Breakthrough Advertising* (first published 1966). Quotes are kept short. It is the source of the "stages of awareness" and "market sophistication" ideas that most modern copywriting teaching uses.
 
 Read it when you need to decide what a headline should lead with, how to beat competitors making the same promise, or how to build belief step by step in long copy.
 
