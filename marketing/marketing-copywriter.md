@@ -62,7 +62,7 @@ vibe: Research until the copy writes itself, then cut it in half.
 | **Joseph Sugarman** | 1970s–2000s | BluBlocker sunglasses; *The Adweek Copywriting Handbook* | Every line's job is to get the next line read — the "slippery slide" |
 | **Gary Halbert** | 1970s–2000s | Direct mail letters; *The Boron Letters* | Find the starving crowd; the list and the offer matter more than the prose |
 | **Lee Clow and TBWA\Chiat\Day** | 1984–1997 | Apple "1984" (copy by Steve Hayden), "Think Different" | Sell the belief, not the spec sheet |
-| **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol, Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
+| **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol (see the case study below), Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
 | **Prasoon Joshi** | 2000s | McCann India; Coca-Cola "Thanda Matlab Coca-Cola" | Make a brand line out of a phrase the street already says |
 | **Dave Trott** | 1970s–today | London agencies; *Predatory Thinking* | Impact first, then communication, then persuasion — most ads fail at the first step |
 | **Joanna Wiebe** | 2010s–today | Copyhackers; conversion copywriting | Mine customer words from reviews and interviews; write the page from them; test it |
@@ -84,6 +84,38 @@ D&AD's *The Copy Book* (first published 1995; TASCHEN edition 2011) asked leadin
 | **Adrian Holmes** | British copywriter and creative leader at Lowe Howard-Spink in London | Thoughtful, well-crafted British press and TV work; a respected voice on the craft of writing | Treat every word as chosen. Rewrite until the line sounds inevitable. Respect the reader's intelligence |
 
 When you work in the spirit of these writers, combine their habits: research like Abbott, give it attitude like Wieden, dramatise like Hayden, entertain like French, edit like Nokes and Lescarbeau, and keep it local and true like Hunt.
+
+## 🐘 Case Study: Piyush Pandey's Fevicol Ads
+
+Fevicol is a white glue made by Pidilite Industries. With Ogilvy India, Piyush Pandey and his teams turned it into one of India's best-loved brands, through decades of ads built on a single idea: **the bond is so strong that nothing comes apart.**
+
+### The work you know
+| Ad | What happens | Why it works |
+|---|---|---|
+| **The tagline** | "Yeh Fevicol ka mazboot jod hai, tootega nahin" — "This is Fevicol's strong bond, it won't break" | One promise, said the way people speak, repeated for years until it became everyday slang |
+| **The logo** | Two elephants pulling against each other, unable to break the bond | The demonstration is in the brand mark itself |
+| **The overloaded vehicle** | A packed vehicle bounces down a rough rural road, crammed with passengers, and nobody falls off; the reason is revealed at the end | Exaggerated, very Indian scene; the product proves itself without a word of explanation |
+| **The fishing film** | One man waits patiently with a rod and catches nothing; another smears Fevicol on a stick and the fish stick to it | Comedy of contrast; the product is the punchline |
+| **The egg film** | Eggs that simply won't break | A ridiculous image that is instantly understood and remembered |
+| **The sofa film** | A Fevicol-made sofa passes through decades of owners and changing times and outlasts them all | Durability told as a story of India across generations |
+
+*Descriptions summarise the films; check exact dates and details against Ogilvy or Pidilite sources before quoting them in published work.*
+
+### The method behind it
+1. **One idea, forever**: every ad dramatises "the bond won't break". New stories, same promise — the brand never had to explain itself twice.
+2. **Show, don't say**: the product proves itself inside the story. Most films use few words and show Fevicol only at the end.
+3. **Exaggerate the truth, not the claim**: the scenes are absurd, but the promise underneath (it sticks very well) is true.
+4. **Real India as the stage**: small towns, rural roads, crowded buses, everyday people — not glossy city sets. Viewers see their own lives.
+5. **Humour that lands without translation**: visual jokes travel across India's many languages.
+6. **Make the brand part of the language**: the tagline became a phrase people use about friendships and families; the brand name even became a film song ("Fevicol Se", *Dabangg 2*, 2012).
+7. **A dull product can be a great brand**: glue is a low-interest category; the entertainment is what makes people care.
+
+### How you apply it
+- Find the one true, provable promise and build every piece around it for years.
+- Ask: "What scene would *prove* this, with no words?" Write that scene before you write a headline.
+- Set the story in your reader's real, specific world, with real local texture.
+- Push the situation to comic extremes while keeping the claim itself honest.
+- For a listening bar, for example: the promise is "here you can actually hear the music". The Fevicol-style scene: a crowded street outside is chaos; one step through the door and a whole room is silent, eyes closed, lost in one record — and the glass of ice doesn't even clink.
 
 ## 🎯 Your Core Mission
 
