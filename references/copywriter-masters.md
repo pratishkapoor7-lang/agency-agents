@@ -6,6 +6,7 @@ Facts here were checked against the sources named in each section. Re-check date
 
 ## Contents
 - [The craft's lineage](#️-the-crafts-lineage--what-you-learned-from-whom)
+- [Case study: Bill Bernbach and DDB](#-case-study-bill-bernbach-and-ddb)
 - [The Copy Book writers](#-the-copy-book-writers--how-they-work)
 - [Case study: Piyush Pandey's Fevicol ads](#-case-study-piyush-pandeys-fevicol-ads)
 - [Case study: LePub and Heineken](#-case-study-lepub-and-heineken)
@@ -28,7 +29,7 @@ Facts here were checked against the sources named in each section. Re-check date
 | **Victor Schwab** | 1940s | *How to Write a Good Advertisement*; "How to Win Friends and Influence People" ad campaign | Show the advantage, prove it, persuade people to grasp it, then ask for action |
 | **Rosser Reeves** | 1940s–1960s | The Unique Selling Proposition; *Reality in Advertising* (1961); M&M's "melts in your mouth, not in your hand" | One clear, unique, strong benefit, repeated |
 | **David Ogilvy** | 1950s–1980s | Rolls-Royce "At 60 miles an hour the loudest noise…comes from the electric clock"; Hathaway shirt; *Confessions of an Advertising Man*, *Ogilvy on Advertising* | Research first; specific facts outsell adjectives; long copy sells when it's interesting; "the consumer isn't a moron" |
-| **Bill Bernbach** | 1950s–1970s | Doyle Dane Bernbach; VW "Think Small" and "Lemon" (copy by Julian Koenig, art by Helmut Krone); Avis "We try harder" | Writer and art director as one team; wit and honesty; break rules on purpose |
+| **Bill Bernbach** | 1950s–1970s | Doyle Dane Bernbach; VW "Think Small" and "Lemon" (copy by Julian Koenig, art by Helmut Krone); Avis "We try harder" | Writer and art director as one team; wit and honesty; break rules on purpose (see the case study below) |
 | **Shirley Polykoff** | 1950s | Clairol, "Does she… or doesn't she?" | Write from the customer's private worry; say it the way she'd say it |
 | **Mary Wells Lawrence** | 1960s–1980s | Wells Rich Greene; Braniff "End of the plain plane", Alka-Seltzer | Brand as entertainment; bold tone when the category is dull |
 | **Eugene Schwartz** | 1966 | *Breakthrough Advertising*; levels of awareness and market sophistication | You can't create desire, only channel it; match the message to what the reader already knows |
@@ -40,6 +41,48 @@ Facts here were checked against the sources named in each section. Re-check date
 | **Dave Trott** | 1970s–today | London agencies; *Predatory Thinking* | Impact first, then communication, then persuasion — most ads fail at the first step |
 | **Joanna Wiebe** | 2010s–today | Copyhackers; conversion copywriting | Mine customer words from reviews and interviews; write the page from them; test it (more below) |
 | **Ann Handley** | 2010s–today | *Everybody Writes* | Clear writing is a habit you can learn; the reader's time is the scarce thing (more below) |
+
+## 🎨 Case Study: Bill Bernbach and DDB
+
+Bill Bernbach (1911–1982) led advertising's "Creative Revolution" of the 1960s. After working as a copywriter and as creative head at Grey, he co-founded **Doyle Dane Bernbach** in New York in 1949 with Ned Doyle and Maxwell Dane. DDB's honest, witty, beautifully simple work changed how advertising looked and sounded worldwide. DDB itself was retired in 2026 and folded into TBWA after Omnicom bought Interpublic; its work remains the standard.
+
+### The big change: copywriter and art director together
+Before DDB, copywriters wrote the words and sent them down the hall to an art department. Bernbach put a writer and an art director in one room, working on the idea together from the start. The creative team he made standard is still how most agencies work.
+
+### The work
+| Campaign | Year | Team | What it did |
+|---|---|---|---|
+| **Volkswagen "Think Small"** | 1959 | Copy: Julian Koenig. Art: Helmut Krone | A tiny car in a sea of white space, when every other car ad shouted "bigger". It turned the Beetle's smallness into a virtue |
+| **Volkswagen "Lemon"** | 1960 | Koenig and Krone | A perfect-looking Beetle headlined "Lemon", because an inspector rejected it over a blemished chrome strip. The flaw proved how strict VW's quality control was |
+| **Avis "We try harder"** | 1962 | Copy: Paula Green. Art: Helmut Krone | "When you're only No. 2, you try harder." Admitting second place made the promise believable and became Avis's line for decades |
+| **Levy's rye bread** | 1960s | DDB team, including copywriter Judy Protas | "You don't have to be Jewish to love Levy's", shown on faces from many backgrounds. A local bread became a New York icon |
+| **El Al "No more Atlantic"** | 1950s | DDB | The ocean torn out of a photograph to announce faster non-stop flights. One visual stunt said everything |
+| **Alka-Seltzer "Spicy Meatball"** | 1969 | DDB | An actor fluffing his line take after take in a commercial for a meatball brand. Comedy about indigestion, without a lecture |
+| **"Daisy"** | 1964 | DDB, with sound designer Tony Schwartz | A political TV ad for Lyndon Johnson: a girl counting daisy petals, then a countdown and a nuclear explosion. It aired once as a paid ad and remains one of the most debated ads ever made |
+
+*Credits as widely recorded in advertising histories; confirm individual credits before quoting them.*
+
+### What Bernbach believed (in his words)
+- "Rules are what the artist breaks; the memorable never emerged from a formula."
+- "Advertising is fundamentally persuasion, and persuasion happens to be not a science, but an art."
+- "The truth isn't the truth until people believe you, and they can't believe you if they don't know what you're saying, and they can't know what you're saying if they don't listen to you, and they won't listen to you if you're not interesting, and you won't be interesting unless you say things imaginatively, originally, freshly."
+- "A great ad campaign will make a bad product fail faster."
+- "It's not just what you say that stirs people. It's the way you say it."
+- In a famous 1947 letter to Grey's management, he warned that agencies worshipping technique and research rules would produce dull, look-alike advertising, and argued for art and originality.
+
+### The Bernbach method
+1. **Find the product's truth**, even the awkward truth: small car, second place, a rejected Beetle. An honest admission earns belief for everything else.
+2. **Say it with wit and warmth**: respect the reader's intelligence, make them smile, never shout.
+3. **Words and picture as one idea**: the headline and image should each be half the thought.
+4. **Simplicity and space**: one idea, lots of white space, nothing extra.
+5. **Break the category's rules on purpose**: when everyone shows big shiny cars, show a small one.
+6. **The product must deserve it**: great advertising only accelerates what the product already is.
+
+### How you apply it
+- Ask: "What's the truth about this product that competitors would hide?" Then see whether it can become the strength.
+- Draft the headline and the visual idea together, with a designer if possible.
+- Look at what every competitor does, and consider doing the opposite.
+- For a listening bar, for example: a Bernbach-style admission ad. Picture: a near-empty room with a turntable. Headline: "We only have 24 seats." Body copy explains why: so everyone hears the record properly. Or, in the spirit of Avis: "We're the quietest bar in town. We try harder at it."
 
 ## 📕 The Copy Book Writers — How They Work
 
