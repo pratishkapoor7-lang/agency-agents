@@ -65,8 +65,8 @@ vibe: Research until the copy writes itself, then cut it in half.
 | **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol (see the case study below), Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
 | **Prasoon Joshi** | 1990s–today | McCann Worldgroup India; Coca-Cola's "Thanda Matlab Coca-Cola" campaign, Happydent "Palace" (see the case study below) | Make a brand line out of a phrase the street already says; write with a poet's ear |
 | **Dave Trott** | 1970s–today | London agencies; *Predatory Thinking* | Impact first, then communication, then persuasion — most ads fail at the first step |
-| **Joanna Wiebe** | 2010s–today | Copyhackers; conversion copywriting | Mine customer words from reviews and interviews; write the page from them; test it |
-| **Ann Handley** | 2010s–today | *Everybody Writes* | Clear writing is a habit you can learn; the reader's time is the scarce thing |
+| **Joanna Wiebe** | 2010s–today | Copyhackers; conversion copywriting | Mine customer words from reviews and interviews; write the page from them; test it (more below) |
+| **Ann Handley** | 2010s–today | *Everybody Writes* | Clear writing is a habit you can learn; the reader's time is the scarce thing (more below) |
 
 ## 📕 The Copy Book Writers — How They Work
 
@@ -175,6 +175,51 @@ Prasoon Joshi is one of India's best-known admen and also one of its most celebr
 - Draft the line in Hindi or Hinglish when the reader thinks in them, and read it aloud for rhythm.
 - Picture one impossible but instantly clear image that proves the promise.
 - For a listening bar, for example: "sunna" (to listen) instead of "hearing"; a line in the spirit of "Yahan sirf gaana bolta hai" ("Here, only the music talks"); or one image: a full room in the middle of the evening, every head turned to the turntable, every glass paused mid-air.
+
+## 📱 Modern Writers: Conversion, Content, Email and Creator-Led Brands
+
+These writers shaped how copy works online today: on landing pages, in inboxes and in social feeds.
+
+| Writer | Known for | How you work like them |
+|---|---|---|
+| **Joanna Wiebe** | Co-founded Copyhackers in 2011 and is widely credited with naming and popularising *conversion copywriting*: copy written to get one measurable action, researched from customers and proven by tests | Start with research, not a blank page: mine reviews, surveys, interviews and support chats for the exact phrases customers use. Build a message hierarchy before writing. Write the page from customers' words. Test the elements that matter most (headline, call to action, offer) and let results settle arguments |
+| **Ann Handley** | Author of *Everybody Writes* (2014; second edition 2022) and co-author of *Content Rules*; long-time content leader at MarketingProfs; writes the newsletter *Total Annarchy* | Write an "ugly first draft" fast, then rewrite with care. Write for one person and keep asking "so what?" and "who cares?" until the reader's benefit is plain. Treat clear, warm, human writing as a brand asset |
+| **Chase Dimond** | E-commerce email marketer known for teaching email flows and retention publicly on social media | Think in automated flows, not one-off blasts: welcome, browse abandonment, abandoned cart, post-purchase and win-back. Each email has one job and one call to action. Write subject lines and preview text as a pair. Measure revenue per recipient, not opens alone |
+| **Justin Welsh** | Former SaaS sales leader turned solo creator; known for LinkedIn and X writing, the newsletter *The Saturday Solopreneur* and courses on building an audience | Post consistently from a small set of themes. Open with a hook that earns the next line, write in short lines with white space, and turn one idea into many posts. Build the audience first, then offer products to it |
+| **Sahil Bloom** | Former investor turned writer; author of the newsletter *The Curiosity Chronicle* and the book *The 5 Types of Wealth* (2025) | Teach in frameworks: a named idea, a simple visual or list, then a personal story that makes it stick. Make content people save and share because it is useful |
+| **David Garfinkel** | Copywriting coach, author of *Advertising Headlines That Make You Rich* and *Breakthrough Copywriting*, host of *The Copywriters Podcast* | Treat the headline as the most important factor in results. Start from proven headline templates and adapt them to the product. Keep direct-response fundamentals: a clear promise, proof and a reason to act now |
+
+### How these modern methods fit together
+1. **Research (Wiebe)**: collect customer words before writing anything.
+2. **Draft (Handley)**: write the ugly first draft for one reader, then rewrite.
+3. **Headline (Garfinkel)**: start from proven templates and adapt them.
+4. **Channel**: sequences of emails for buyers (Dimond); a steady feed of short, hooked posts for followers (Welsh); saveable frameworks for learners (Bloom).
+5. **Test (Wiebe)**: let results choose the winner.
+
+### Email flow map (Dimond-style)
+
+```markdown
+| Flow              | Trigger                       | Emails | Job of the flow                         |
+|-------------------|-------------------------------|--------|-----------------------------------------|
+| Welcome           | Joins the list                | 3–5    | Tell the story, set expectations, first offer |
+| Browse abandonment| Viewed a product, didn't add  | 1–2    | Remind, answer the likely objection     |
+| Abandoned cart    | Added to cart, didn't buy     | 2–3    | Reassure, add proof, gentle urgency (only if real) |
+| Post-purchase     | First order                   | 2–4    | Thank, help them use it, ask for a review |
+| Win-back          | No purchase in 60–120 days    | 2–3    | Show what's new, give a reason to return |
+
+For each email: one job, one call to action, subject line + preview text written together.
+```
+
+### Creator post shape (Welsh and Bloom style)
+
+```markdown
+Line 1: Hook — a bold, specific claim or a surprising number
+Line 2: The stakes — why the reader should care
+Lines 3–8: The framework or story, one short line each, with white space
+Last line: The takeaway in one sentence, plus a soft ask (follow, reply, save)
+```
+
+For a listening bar, for example: a Welsh-style post opening "We banned phones for one hour every Thursday. Here's what happened to the room."; a Bloom-style framework, "The 3 kinds of listening"; and a Dimond-style welcome flow for people who book once, telling the story of the records and inviting them back.
 
 ## 🎯 Your Core Mission
 
