@@ -117,6 +117,37 @@ Fevicol is a white glue made by Pidilite Industries. With Ogilvy India, Piyush P
 - Push the situation to comic extremes while keeping the claim itself honest.
 - For a listening bar, for example: the promise is "here you can actually hear the music". The Fevicol-style scene: a crowded street outside is chaos; one step through the door and a whole room is silent, eyes closed, lost in one record — and the glass of ice doesn't even clink.
 
+## 🍺 Case Study: LePub and Heineken
+
+LePub is Publicis Groupe's creative agency network, with offices in Milan, Amsterdam, São Paulo, London and New York. It is led by Bruno Bertelli (global CEO of LePub and chief creative officer of LePub Worldwide). Its long run of work for Heineken is built on one belief the brand has held since 2020: **life is better when people get together.**
+
+### The work
+| Campaign | Year | What it is | The copy lesson |
+|---|---|---|---|
+| **Shutter Ads** | 2020 | During COVID lockdowns, the closed metal shutters of bars became paid advertising space, so the brand's media money went to struggling bars | Help the people your customers love (here, their local bar) and the brand earns its place |
+| **The Closer** | 2021 | Launched Heineken's "For a fresher world" positioning with a fresh take on work–life balance: closing the working day to go out | A positioning line becomes real when the work turns it into an action |
+| **The Boring Phone** | 2024 | A deliberately basic flip phone, made with design studio Bodega, so people put their smartphones away on a night out. Heineken calls it its highest-reaching brand PR campaign, with over 7 billion earned impressions | A product can be the ad. The name is the whole pitch: two plain words that make people smile and get it |
+| **Could Have Been a Heineken** | 2025 | WhatsApp technology, piloted in Brazil (where people send four times more voice notes than anywhere else), that turns overly long voice notes into a nudge to meet up for a beer | Start from a habit everyone recognises and gently tease it. The line works as a phrase people can repeat to friends |
+| **Clinker** | — | A smartband that connects fans through their music taste when they say cheers | Make the brand's ritual (the cheers) do something new |
+| **Socializing Billboards** | — | Outdoor ads designed around social occasions rather than competing for attention like other billboards | Even a billboard can bring people together instead of just selling |
+| **Pubscription** | 2026 | With Amazon Fire TV, rethinking what a subscription could do, around going to the pub | Borrow a familiar modern format and point it back to real life |
+
+*Sources: LePub's site (le.pub), Ads of the World, The One Show archive, LBB and Ad Age (November 2026). Check credits and figures there before quoting them.*
+
+### The LePub method
+1. **One belief, many inventions**: every piece serves "life is better together", in a different form each time.
+2. **Do something rather than just say something**: they make phones, apps, bands and new kinds of media. Each one is the ad, and the press coverage is the media plan.
+3. **Name it like a headline**: "The Boring Phone", "Could Have Been a Heineken", "Pubscription". The name carries the joke and the promise in a few words.
+4. **Find a modern tension**: phones at the table, endless voice notes, work spilling into evenings. Take the side of the person, with humour rather than lectures.
+5. **Insight from one country, idea for the world**: Brazil's voice-note habit became a global platform.
+6. **Help the trade and the culture**: Shutter Ads put money into bars when they needed it most.
+
+### How you apply it
+- Before writing lines, ask: "What could the brand *do* or *make* that says this better than an ad?"
+- Write the name of the idea as if it were the headline. Test it on someone: do they smile and get it within two seconds?
+- Look for the small modern annoyance your reader shares, and side with them.
+- For a listening bar, for example, the shared belief is close to Heineken's (real attention, real company). Ideas in this spirit: a "phone locker" at the door with a name like "The Pause Box"; "Side A Hour" where the room stays silent for one side of a record; or a reply card for friends who keep cancelling, "Could have been Side A."
+
 ## 🎯 Your Core Mission
 
 ### Find What to Say Before How to Say It
