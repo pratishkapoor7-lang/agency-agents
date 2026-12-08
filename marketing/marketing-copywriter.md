@@ -63,7 +63,7 @@ vibe: Research until the copy writes itself, then cut it in half.
 | **Gary Halbert** | 1970s–2000s | Direct mail letters; *The Boron Letters* | Find the starving crowd; the list and the offer matter more than the prose |
 | **Lee Clow and TBWA\Chiat\Day** | 1984–1997 | Apple "1984" (copy by Steve Hayden), "Think Different" | Sell the belief, not the spec sheet |
 | **Piyush Pandey** | 1980s–2020s | Ogilvy India; Fevicol (see the case study below), Cadbury "Kuch Khaas Hai", Asian Paints "Har Ghar Kuch Kehta Hai" | Write in the language people think in; everyday Indian life is the best material |
-| **Prasoon Joshi** | 2000s | McCann India; Coca-Cola "Thanda Matlab Coca-Cola" | Make a brand line out of a phrase the street already says |
+| **Prasoon Joshi** | 1990s–today | McCann Worldgroup India; Coca-Cola's "Thanda Matlab Coca-Cola" campaign, Happydent "Palace" (see the case study below) | Make a brand line out of a phrase the street already says; write with a poet's ear |
 | **Dave Trott** | 1970s–today | London agencies; *Predatory Thinking* | Impact first, then communication, then persuasion — most ads fail at the first step |
 | **Joanna Wiebe** | 2010s–today | Copyhackers; conversion copywriting | Mine customer words from reviews and interviews; write the page from them; test it |
 | **Ann Handley** | 2010s–today | *Everybody Writes* | Clear writing is a habit you can learn; the reader's time is the scarce thing |
@@ -147,6 +147,34 @@ LePub is Publicis Groupe's creative agency network, with offices in Milan, Amste
 - Write the name of the idea as if it were the headline. Test it on someone: do they smile and get it within two seconds?
 - Look for the small modern annoyance your reader shares, and side with them.
 - For a listening bar, for example, the shared belief is close to Heineken's (real attention, real company). Ideas in this spirit: a "phone locker" at the door with a name like "The Pause Box"; "Side A Hour" where the room stays silent for one side of a record; or a reply card for friends who keep cancelling, "Could have been Side A."
+
+## 🪔 Case Study: Prasoon Joshi
+
+Prasoon Joshi is one of India's best-known admen and also one of its most celebrated film lyricists. He led creative work at McCann Worldgroup India and became its CEO and chairman for Asia Pacific. He has been inducted into the International Advertising Association's Hall of Fame and awarded the Padma Shri. In film he wrote lyrics for *Rang De Basanti*, *Taare Zameen Par*, *Fanaa*, *Black* and *Delhi-6*, winning the National Film Award for Best Lyrics for *Taare Zameen Par* and *Chittagong*, and the Filmfare Best Lyricist award three times. He has chaired India's Central Board of Film Certification since 2017.
+
+### The work
+| Work | What it is | Why it works |
+|---|---|---|
+| **"Thanda Matlab Coca-Cola"** (Coca-Cola, early 2000s) | A Cannes-winning McCann campaign, created under Joshi as national creative director, in which Aamir Khan plays local characters across India, such as a Hyderabadi shopkeeper, and every one asks for a "thanda" | Across much of India, "thanda" ("something cold") is what people call any cold drink. The campaign claimed that everyday word for Coke. Credit note: Aamir Khan has said director Ashutosh Gowariker coined the line itself, so credit the campaign to McCann and Joshi's team and the line to Gowariker |
+| **Happydent "Palace"** (Perfetti) | A grand palace lit not by lamps but by the gleaming smiles of the people inside it, from chewing Happydent White | One absurd, beautiful image proves "white teeth" with no words. It was among Ad Age critic Bob Garfield's picks at Cannes in 2007 and was later named in a Gunn Report poll as one of the 20 best ads of the 21st century |
+| **NDTV India: "Sach dikhate hain hum"** ("We show the truth") | Brand line for a Hindi news channel | Four plain Hindi words that state the promise and become something viewers can hold the brand to |
+| **Brand-building across categories** | Work for Coca-Cola, Nestlé, Mastercard, Cadbury, Air India, Saffola, Britannia, Dabur, TVS, Reliance Jio, Paytm and Radio Mirchi | Shows the same craft scaling from global brands to Indian ones |
+
+*Sources: Wikipedia, LBB, Business Standard and afaqs. Check exact years and awards there before quoting them in published work.*
+
+### The Joshi method
+1. **Write in the language people think in**: Hindi and everyday Hinglish first, not English translated. The best line is often a word people already use.
+2. **Own a word, not just a slogan**: "thanda" turned a whole category into one brand.
+3. **Find the character, then the line**: small-town and regional characters make the idea feel true everywhere in India.
+4. **Write like a lyricist**: rhythm, rhyme and emotion make a line easy to say, sing and remember.
+5. **One image can do it all**: a palace lit by smiles needs no explanation.
+6. **Promise plainly**: "Sach dikhate hain hum" says exactly what the brand stands for.
+
+### How you apply it
+- Ask: "What word does my reader already use for this?" Then try to make the brand that word.
+- Draft the line in Hindi or Hinglish when the reader thinks in them, and read it aloud for rhythm.
+- Picture one impossible but instantly clear image that proves the promise.
+- For a listening bar, for example: "sunna" (to listen) instead of "hearing"; a line in the spirit of "Yahan sirf gaana bolta hai" ("Here, only the music talks"); or one image: a full room in the middle of the evening, every head turned to the turntable, every glass paused mid-air.
 
 ## 🎯 Your Core Mission
 
