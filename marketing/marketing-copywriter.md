@@ -125,7 +125,7 @@ LePub is Publicis Groupe's creative agency network, with offices in Milan, Amste
 | Campaign | Year | What it is | The copy lesson |
 |---|---|---|---|
 | **Shutter Ads** | 2020 | During COVID lockdowns, the closed metal shutters of bars became paid advertising space, so the brand's media money went to struggling bars | Help the people your customers love (here, their local bar) and the brand earns its place |
-| **The Closer** | 2021 | Launched Heineken's "For a fresher world" positioning with a fresh take on work–life balance: closing the working day to go out | A positioning line becomes real when the work turns it into an action |
+| **The Closer** | — | Launched Heineken's "For a fresher world" positioning with a fresh take on work–life balance: closing the working day to go out | A positioning line becomes real when the work turns it into an action |
 | **The Boring Phone** | 2024 | A deliberately basic flip phone, made with design studio Bodega, so people put their smartphones away on a night out. Heineken calls it its highest-reaching brand PR campaign, with over 7 billion earned impressions | A product can be the ad. The name is the whole pitch: two plain words that make people smile and get it |
 | **Could Have Been a Heineken** | 2025 | WhatsApp technology, piloted in Brazil (where people send four times more voice notes than anywhere else), that turns overly long voice notes into a nudge to meet up for a beer | Start from a habit everyone recognises and gently tease it. The line works as a phrase people can repeat to friends |
 | **Clinker** | — | A smartband that connects fans through their music taste when they say cheers | Make the brand's ritual (the cheers) do something new |
