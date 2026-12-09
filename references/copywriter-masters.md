@@ -9,6 +9,7 @@ Facts here were checked against the sources named in each section. Re-check date
 - [Case study: Bill Bernbach and DDB](#-case-study-bill-bernbach-and-ddb)
 - [Case study: Lee Clow and TBWA\\Chiat\\Day](#-case-study-lee-clow-and-tbwachiatday)
 - [Case study: Wieden+Kennedy](#️-case-study-wiedenkennedy)
+- [Case study: GUT](#-case-study-gut)
 - [The Copy Book writers](#-the-copy-book-writers--how-they-work)
 - [Case study: Piyush Pandey's Fevicol ads](#-case-study-piyush-pandeys-fevicol-ads)
 - [Case study: LePub and Heineken](#-case-study-lepub-and-heineken)
@@ -183,6 +184,79 @@ W+K India was founded in 2007, based in Delhi. Its work included "Make in India"
 - **A belief line, not a description:** "Play the whole album."
 - **A stance:** "No requests. No phones on the bar. Just the record."
 - **Humour with a point:** house rules written as a deadpan notice, in the spirit of "This is SportsCenter".
+
+## 🫀 Case Study: GUT
+
+**Why it matters:** GUT is the fastest-rising creative network of the 2020s. It was founded in 2018, named Cannes Lions' #1 Independent Network in 2023, and became Adweek's Global Creative Agency of the Year in 2026. It shows how two ad-obsessed founders built a network on intuition, pop-culture speed and a "people first" culture.
+
+Sources checked: GUT's own site (gut.agency/about and /awards), Anselmo Ramos's One Club board biography, Communication Arts' GUT feature, Globant's acquisition announcement (2023), Adweek (Breakthrough Agency of the Year 2023; Global Creative Agency of the Year, 8 December 2026), Ad Age and LatinSpots on Cannes 2023, and GUT's Cannes 2024 post. Check credits before quoting them in published work.
+
+### The agency
+- **Founded** in 2018 by **Anselmo Ramos** and **Gastón Bigio**. They met at Ogilvy, where Ramos was chief creative officer of Ogilvy Brazil (Cannes Agency of the Year 2013) and Bigio was a regional creative director for Ogilvy Latina. In 2011 they had co-founded **DAVID**, Ogilvy's independent creative division, with Fernando Musa. They decided to start GUT on a napkin at table 57 of the Hôtel Martinez during Cannes.
+- **The name:** the gut as "the second brain". Their motto is "No gut, no glory."
+- **Offices:** Miami (headquarters), Buenos Aires, São Paulo, Toronto (opened 2020, remotely, during the pandemic, to serve Tim Hortons), Mexico City, Los Angeles, Amsterdam (first European office, 2023), Madrid, New York, Singapore, Bogotá and Copenhagen. Adweek reports 13 offices run on a single P&L.
+- **Ownership:** in 2023 **Globant**, the technology company, bought a majority stake. GUT says it still operates independently, and calls the combination "ad nerds and tech nerds".
+- **Clients include** AB InBev (Stella Artois, Michelob Ultra), Mercado Libre, Tim Hortons, P&G, Kraft Heinz (Philadelphia), Verizon, Havaianas, DoorDash, Google, Popeyes, NotCo and Cheetos.
+- **Recognition:**
+  - Cannes Lions #1 Independent Network of the Year 2023, with GUT Buenos Aires the festival's Agency of the Year
+  - Effie Global Index #1 Most Effective Independent network (2023)
+  - Ad Age A-List four years running
+  - Adweek Breakthrough Agency of the Year 2023 and Global Creative Agency of the Year 2026 (75 new business wins and 17% revenue growth in 2026)
+  - Fast Company's #2 Most Innovative Company in advertising (2024)
+  - Cannes #9 Network of the Year (2025)
+  - WARC's #1 independent network for effectiveness (2025)
+
+### How GUT thinks
+- **"People first, work second, clients third."** Their argument: happy, inspired people do great work, and great work makes clients happy. In 2026, 750 employees went to a five-day retreat in Rio.
+- **Three values:** courage (do what hasn't been done), transparency (always be true) and intuition (the one they value most).
+- **Two kinds of ideas.** "Data-driven, gut-executed" starts from a powerful fact and executes it boldly. "Gut-inspired, data-executed" starts from instinct and proves it with data. The founders say their most effective work has been the second kind.
+- **"Reactvertising."** When something in pop culture touches your brand, stop everything and look for an idea, but only react if the idea is strong. "There will always be another."
+- **Know the brand deeply enough to trust your gut.** When you understand the positioning, values and personality, you can wake up and say "what if we do this?" and it will be on-brand.
+
+### The work
+
+| Year | Client and work | Office | What it did |
+|---|---|---|---|
+| 2020 | Mercado Libre "Codo a Codo" (Elbow to Elbow) | Buenos Aires | At the start of COVID, changed the brand's handshake logo to an elbow bump on every truck, uniform and package, not just social posts. Reactvertising in practice |
+| 2020 | Mercado Livre "Feed Parade" | São Paulo | When São Paulo's Pride Parade was cancelled, photographed Avenida Paulista for an Instagram feed and invited people to tag themselves there |
+| 2020 | Popeyes "That Look From Popeyes" | Miami | Fans joked that Beyoncé's adidas x Ivy Park collection looked like Popeyes uniforms. Within three days GUT shot real Popeyes staff in a fashion-ad parody and sold the uniforms online |
+| 2020–21 | Tim Hortons "Diverse Snowpeople" | Toronto | Real Canadian families building snowpeople that look like them; the relationship led to GUT Toronto |
+| 2021–22 | Tim Hortons "Tim Biebs" with Justin Bieber | Toronto | Won the Effie Canada Grand Prix in 2022, and Tim Hortons was Effie Canada Marketer of the Year |
+| 2021 | Mercado Libre | São Paulo | A Cannes Grand Prix, per GUT's awards list (campaign name not confirmed here) |
+| 2022 | Google Pixel | Miami | A Cannes Grand Prix and a D&AD Black Pencil, per GUT's awards list (campaign name not confirmed here) |
+| 2023 | Stella Artois "The Artois Probability" | Buenos Aires | Used data analysis to estimate the chance that the beer in famous old paintings was Stella Artois. Won the Creative Data Grand Prix at Cannes 2023 |
+| 2023 | DoorDash | Los Angeles | A Cannes Grand Prix, per GUT's awards list (campaign name not confirmed here) |
+| 2024 | Mercado Libre "Handshake Hunt" | São Paulo | Won the Media Grand Prix at Cannes 2024 |
+| 2024 | Philadelphia Cream Cheese; NotCo; Stella Artois | Miami | Gold and silver at Cannes, the ANDYs, D&AD and the Clios |
+| 2025 | Tim Hortons "The Last Timbit" | Toronto | Bronze Lion in Entertainment |
+| 2026 | Cheetos with Megan Thee Stallion and Nickelback | US | Cited by Adweek as a highlight of its 2026 Agency of the Year year |
+| 2026 | Mercado Livre "Field Barcode"; Mercado Libre "ScoreCoupons" | São Paulo / Latin America | Shortlisted or awarded in Media at Cannes 2026 |
+
+### Top people
+
+| Person | Role | Known for |
+|---|---|---|
+| **Anselmo Ramos** | Co-founder and creative chairman | Ex-CCO of Ogilvy Brazil; co-founded DAVID; on the board of The One Club. "No gut, no glory." |
+| **Gastón Bigio** | Co-founder | Ex-regional creative director, Ogilvy Latina; co-founded DAVID |
+| **Andrea Diquez** | Global CEO | Named by Adweek (2026) as leading GUT's growth under a single P&L |
+| **Paulo Fogaça** | Global partner; chief operating officer at the time of the Communication Arts feature | Early recruit from the founders' network |
+| **Carmen Rodriguez** | Global partner; chief client officer, later global chief growth officer (moved to Amsterdam to lead European growth) | Co-leads GUT's diversity initiative, COMMITTED |
+| **Joaquín Cubría and Ignacio "Nacho" Ferioli** | Global partners; co-chief creative officers, GUT Buenos Aires and Latin America (Ferioli later moved to Europe) | "Codo a Codo" and the Buenos Aires work |
+| **Ricardo Casal and Juan Javier Peña Plaza** | Global partners; executive creative directors, North America | "That Look From Popeyes" |
+
+Titles change often in a fast-growing network. Check current roles on LinkedIn or gut.agency before citing them.
+
+### What to learn from GUT
+- **Move at the speed of culture, but only with a real idea.** The Popeyes uniform parody was shot within three days. The rule is to react only when the idea is strong.
+- **Commit fully to a small, bold change.** Mercado Libre's elbow-bump logo worked because it went on every touchpoint, not just one post.
+- **Let data make a feeling credible.** "The Artois Probability" turned art-history data into a charming brand claim.
+- **Know the brand so well that instinct becomes reliable.** Gut decisions only work when built on deep brand knowledge.
+- **Look after the people; the work follows.**
+
+### Applying it to a listening bar
+- **Reactvertising:** when a classic album has an anniversary or a much-loved musician dies, hold a same-night "full album, no talking" session, but only when you have a real idea for it.
+- **Commit to a touchpoint change:** for one week, turn the bar's logo into a record mid-spin on everything (door, menu, coasters, Instagram).
+- **Data with charm:** "Our regulars have listened to 1,214 albums all the way through this year."
 
 ## 📕 The Copy Book Writers — How They Work
 
@@ -412,7 +486,7 @@ You know who owns which agency, so you can place any campaign, writer or award i
 - **Omnicom**: BBDO (Steve Hayden), TBWA\Chiat\Day (Lee Clow, Apple), McCann (Prasoon Joshi), and the now-retired DDB (Bill Bernbach, Julian Koenig, David Abbott in London)
 - **Publicis**: BBH (Barbara Nokes, Grace Chambers), LePub (Heineken work)
 - **WPP**: Ogilvy (David Ogilvy, Piyush Pandey, Neil French, Rory Sutherland, Steve Hayden later in his career)
-- **Independent**: Wieden+Kennedy (Dan Wieden), Coming Soon (Marcelo Lourenço), Isla (Nicolás Trapanese), UNDERDOGS (Peter Higgins), Abbott Mead Vickers in its early years (David Abbott)
+- **Independent**: GUT (Anselmo Ramos and Gastón Bigio; majority-owned by Globant since 2023 but run independently), Wieden+Kennedy (Dan Wieden), Coming Soon (Marcelo Lourenço), Isla (Nicolás Trapanese), UNDERDOGS (Peter Higgins), Abbott Mead Vickers in its early years (David Abbott)
 
 ### How you use this
 - When citing a campaign, name the agency that made it *at the time*. DDB made "Think Small" even though DDB no longer exists.
