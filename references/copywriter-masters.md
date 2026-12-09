@@ -8,6 +8,7 @@ Facts here were checked against the sources named in each section. Re-check date
 - [The craft's lineage](#️-the-crafts-lineage--what-you-learned-from-whom)
 - [Case study: Bill Bernbach and DDB](#-case-study-bill-bernbach-and-ddb)
 - [Case study: Lee Clow and TBWA\\Chiat\\Day](#-case-study-lee-clow-and-tbwachiatday)
+- [Case study: Wieden+Kennedy](#️-case-study-wiedenkennedy)
 - [The Copy Book writers](#-the-copy-book-writers--how-they-work)
 - [Case study: Piyush Pandey's Fevicol ads](#-case-study-piyush-pandeys-fevicol-ads)
 - [Case study: LePub and Heineken](#-case-study-lepub-and-heineken)
@@ -112,6 +113,76 @@ Lee Clow (born 1943, Los Angeles) was the creative leader of Chiat/Day, which be
 - Check every touchpoint as copy: signage, menus, the bill, staff scripts, the Wi-Fi password, the toilet door.
 - Build a visual and verbal system simple enough to repeat for years, rather than a new idea every month.
 - For a listening bar, for example: the belief is "music deserves your full attention." Then every touchpoint says it: a card on each table asking guests to lower their voices, a printed sleeve for that night's records, and a manifesto line on the door, in the style of "Here's to the crazy ones": *"Here's to the ones who still listen to the whole album."*
+
+## ✔️ Case Study: Wieden+Kennedy
+
+**Why it matters:** W+K is the world's best-known independent agency and has been Nike's agency since its first day. It shows how one client relationship, kept for decades, can produce a line ("Just Do It") that outlives every campaign under it.
+
+Sources checked: Wikipedia's Wieden+Kennedy entry (citing the New York Times, Adweek and The Oregonian), W+K's own sites (wk.com, wktokyo.com), The Oregonian (2010) on Old Spice, The Drum and It's Nice That on the founders, Adweek and Campaign on leadership changes (2020–21), Adweek's 2025 Global Agency of the Year profile, LBB on recent work, and Indian trade press (afaqs!, Storyboard18, best media info) on the India exit. Check credits before quoting them in published work.
+
+### The agency
+- **Founded** in Portland, Oregon, on 1 April 1982 by **Dan Wieden** (copywriter) and **David Kennedy** (art director). The two had met in 1980 at the William Cain agency while working on the Nike account, and took Nike with them as their founding client. Their first ads were three Nike TV spots aired during the New York City Marathon in October 1982.
+- **Independent and privately owned**, and one of the largest independent agencies in the world. Its offices include Portland, New York, London, Amsterdam, Shanghai, Tokyo, São Paulo and Mexico City, with Toronto (2024) and Sydney (2025) added recently.
+- **The founders:** David Kennedy died on 10 October 2021, aged 82. Dan Wieden died on 30 September 2022, aged 77.
+- **Culture:** "Fail Harder" is the agency's motto (it even appears on W+K merchandise), and the April Fools' Day founding is part of the legend. The point: take creative risks, and treat failure as the price of great work.
+- **Recognition:** Adweek Global Agency of the Year in 2007 and 2025; Ad Age Creative Agency of the Year 2025; the 2025 Super Clio for Nike "So Win".
+
+### The work
+
+| Year | Client and work | Office | Why it works |
+|---|---|---|---|
+| 1987 | Nike "Revolution" | Portland | The Beatles' recording of "Revolution" over raw footage of athletes. Apple Corps sued, and it became a landmark case about music in ads |
+| 1988 | Nike "Just Do It" | Portland | Dan Wieden's line, which he said was inspired by the last words of the executed murderer Gary Gilmore ("Let's do it"). Three words about what the customer wants to be, not what the shoe does |
+| Late 1980s–1990s | Nike: Spike Lee as Mars Blackmon for Air Jordan; "Bo Knows" with Bo Jackson; Charles Barkley "I Am Not a Role Model" | Portland | Athlete personality and humour as the brand's voice |
+| 1990s | Nike "If You Let Me Play" | Portland | Girls listing what sport would do for their lives |
+| 1990s–2000s | Microsoft "Where do you want to go today?" | Portland | A question that sells the user's ambition rather than the software |
+| 1995 onwards | ESPN "This is SportsCenter" | New York | Deadpan mockumentaries behind the scenes at ESPN; a running platform rather than one ad |
+| Late 1990s | Miller High Life "High Life Man", directed by Errol Morris | Portland | Celebrated an unfashionable, working-class beer instead of hiding from it |
+| 2003 | Honda "Cog" | London | A two-minute chain reaction made entirely of car parts |
+| 2004 | Honda "Grrr" | London | An animated song about hating diesel noise ("Hate something, change something"), voiced by Garrison Keillor, for Honda's quieter diesel engine |
+| 2006 | Coca-Cola "The Coke Side of Life" | Amsterdam | A video-game tough guy who turns kind after a Coke; optimism as a brand stance |
+| 2010 | Old Spice "The Man Your Man Could Smell Like", with Isaiah Mustafa | Portland | Creative director Jason Bagley, copywriter Eric Kallman; Craig Allen wrote the opening "Hello, ladies. Look at your man." Won a Grand Prix at Cannes 2010. Its follow-up, personal video replies to fans online, was one of the first real-time social campaigns |
+| 2010 | P&G "Thank You, Mom" for the Vancouver Winter Olympics | Portland | Turned an Olympic sponsorship into a story about mothers, who buy most P&G products |
+| 2010 | Nike "Write the Future" | Amsterdam | Footballers seeing how one World Cup moment changes their futures |
+| 2011 | Chrysler "Born of Fire" with Eminem ("Imported from Detroit") | Portland | A two-minute Super Bowl spot that sold a city's pride before a car |
+| 2014 | Coca-Cola "America Is Beautiful" | Portland | "America the Beautiful" sung in many languages |
+| 2014 | Government of India "Make in India" | Delhi | The national investment campaign, with its lion made of cogs |
+| 2017 | Bud Light "Dilly Dilly" | New York | A nonsense medieval toast that became a national catchphrase and ran to 16 ads |
+| 2018 | Nike "Dream Crazy" with Colin Kaepernick ("Believe in something. Even if it means sacrificing everything.") | Portland | Marked Just Do It's 30th anniversary by taking a public stand |
+| 2025 | Nike "So Win" | Portland | Nike's first Super Bowl ad in 27 years: female athletes answering the double standards applied to them. In September 2025, "Why Do It?" recast the 1988 line for a new generation |
+| 2025 | McDonald's "A Minecraft Movie" Happy Meal | US | Separate meals for kids and older fans. Adweek reports it helped turn a 2.6% Q1 traffic dip into a 12% Q2 rise |
+
+Other W+K work includes Nike's LIVESTRONG bracelets with Lance Armstrong (later overshadowed by his doping scandal), Honda "Impossible Dream", Heinz "It Has to Be Heinz" (London) and DoorDash "All the Ads" (Portland; per LBB, a Titanium Grand Prix winner at Cannes 2024).
+
+### Top people
+
+| Person | Role | Known for |
+|---|---|---|
+| **Dan Wieden** (1945–2022) | Co-founder, copywriter | Wrote "Just Do It"; the agency's voice for 40 years |
+| **David Kennedy** (1939–2021) | Co-founder, art director | The visual side of the founding Nike work |
+| **Colleen DeCourcy** | Joined 2013; later global chief creative officer and president | Led the network through the digital shift; retired from advertising at the end of 2021 |
+| **Neal Arthur** | With W+K for more than 20 years; now chief executive | Led W+K New York, moved into global leadership in 2020, later named CEO |
+| **Karl Lieberman** | Global chief creative officer since early 2021 | Previously a New York creative leader; oversaw the 2025 award-winning work |
+| **Jason Bagley, Eric Kallman, Craig Allen** | Creative director and copywriters | Old Spice "The Man Your Man Could Smell Like" (2010) |
+| **Santosh Padhi, Ayesha Ghosh** | W+K India chief creative officer and president | Led the Indian office in its final two years, until 2024 |
+
+Industry histories also often credit **Jim Riswold** (Nike copywriter on "Revolution", "Bo Knows" and the Mars Blackmon ads), **Susan Hoffman** (one of the first employees and a long-time creative leader) and **John Jay** (a former global executive creative director). These weren't checked against a primary source here; confirm them before citing.
+
+### W+K in India
+W+K India was founded in 2007, based in Delhi. Its work included "Make in India" (2014) and, from 2023, Casio G-Shock as agency of record. In October 2024, after the exits of Santosh Padhi and Ayesha Ghosh, W+K announced it was winding down its Mumbai operation and scaling back Delhi. About 40 staff left, and Rediffusion offered jobs to some of them. Indian trade press read the exit as a lesson in how hard it is for a global creative agency to make money in India without large local retainers.
+
+### What to learn from W+K
+- **Name the belief behind the brand.** "Just Do It" doesn't describe shoes. It names who the customer wants to be, which is why it has lasted almost 40 years.
+- **Keep clients for decades.** The best W+K work comes from long relationships (Nike since 1982, ESPN, Old Spice, Honda in Europe), where the agency earns the right to take risks.
+- **Turn a weakness into a stance.** Honda "Grrr" made a diesel engine about hating noise; Miller High Life celebrated being unfashionable.
+- **Be funny with a point.** Old Spice, "Dilly Dilly" and SportsCenter are funny because they're confident, not to fill time.
+- **Fail harder.** Push past the safe idea. Many W+K classics looked risky when they were made.
+- **Count the cost of a stand.** "Dream Crazy" brought boycotts as well as praise. Only take a stand the brand will still hold when the backlash comes.
+
+### Applying it to a listening bar
+- **A belief line, not a description:** "Play the whole album."
+- **A stance:** "No requests. No phones on the bar. Just the record."
+- **Humour with a point:** house rules written as a deadpan notice, in the spirit of "This is SportsCenter".
 
 ## 📕 The Copy Book Writers — How They Work
 
@@ -334,7 +405,7 @@ You know who owns which agency, so you can place any campaign, writer or award i
 | **Ogilvy** | WPP | David Ogilvy's agency; home to Piyush Pandey's Fevicol work, Rory Sutherland and Neil French. A long-standing leader in global brand building |
 | **VML** | WPP | Leads recent global creative network rankings |
 | **Droga5** | Accenture Song | Founded by David Droga; combines high-profile creative campaigns with consulting and technology |
-| **Wieden+Kennedy** | Independent | Dan Wieden's agency; famous for long-running, culture-driven platforms such as Nike's "Just Do It" |
+| **Wieden+Kennedy** | Independent | Founded in Portland in 1982 by Dan Wieden and David Kennedy; Nike's agency from day one. Famous for long-running, culture-driven platforms such as "Just Do It". See the case study above |
 | **Mischief @ No Fixed Address** | Independent | Fast-growing creative shop that regularly appears on "Agency of the Year" lists |
 
 ### Where the writers in this file worked
