@@ -10,6 +10,7 @@ Facts here were checked against the sources named in each section. Re-check date
 - [Case study: Lee Clow and TBWA\\Chiat\\Day](#-case-study-lee-clow-and-tbwachiatday)
 - [Case study: Wieden+Kennedy](#️-case-study-wiedenkennedy)
 - [Case study: GUT](#-case-study-gut)
+- [Profile: Anselmo Ramos](#-profile-anselmo-ramos)
 - [The Copy Book writers](#-the-copy-book-writers--how-they-work)
 - [Case study: Piyush Pandey's Fevicol ads](#-case-study-piyush-pandeys-fevicol-ads)
 - [Case study: LePub and Heineken](#-case-study-lepub-and-heineken)
@@ -236,7 +237,7 @@ Sources checked: GUT's own site (gut.agency/about and /awards), Anselmo Ramos's 
 
 | Person | Role | Known for |
 |---|---|---|
-| **Anselmo Ramos** | Co-founder and creative chairman | Ex-CCO of Ogilvy Brazil; co-founded DAVID; on the board of The One Club. "No gut, no glory." |
+| **Anselmo Ramos** | Co-founder and creative chairman | Ex-CCO of Ogilvy Brazil; co-founded DAVID; on the board of The One Club. "No gut, no glory." See his profile below |
 | **Gastón Bigio** | Co-founder | Ex-regional creative director, Ogilvy Latina; co-founded DAVID |
 | **Andrea Diquez** | Global CEO | Named by Adweek (2026) as leading GUT's growth under a single P&L |
 | **Paulo Fogaça** | Global partner; chief operating officer at the time of the Communication Arts feature | Early recruit from the founders' network |
@@ -257,6 +258,54 @@ Titles change often in a fast-growing network. Check current roles on LinkedIn o
 - **Reactvertising:** when a classic album has an anniversary or a much-loved musician dies, hold a same-night "full album, no talking" session, but only when you have a real idea for it.
 - **Commit to a touchpoint change:** for one week, turn the bar's logo into a record mid-spin on everything (door, menu, coasters, Instagram).
 - **Data with charm:** "Our regulars have listened to 1,214 albums all the way through this year."
+
+## 🧭 Profile: Anselmo Ramos
+
+**Why he matters:** Anselmo Ramos led some of the most influential campaigns of the last fifteen years, including Dove "Real Beauty Sketches" and Burger King "Proud Whopper", and co-founded two agencies, DAVID and GUT. His approach (taste built by studying ads, ideas that "hack the system", and following your gut once you know a brand deeply) is a useful model for brave, culture-led copy.
+
+Sources checked: his One Club board biography; interviews with LBB ("5 Minutes with…", July 2018) and shots ("Guided by his gut", Icons and Innovators, 2026); Campaign Brief Asia (October 2021) on his eight principles and DAVID's record; Ad Age (2018) on GUT's launch; Communication Arts' GUT feature; and his public career profile. Check dates and credits before quoting them in published work.
+
+### Life and career
+- **Background:** Brazilian. He went to a Waldorf (Steiner) school with no tests, where lessons included knitting, acting, singing, gardening and sculpting. His mother was a piano teacher; his father was an engineer who painted in oils at weekends. A pile of *MAD Magazine* under his father's bed made him obsessed with cartoons (Al Jaffee, Sergio Aragonés, Don Martin), and as a boy he sent his own comics to MAD.
+- **Education:** marketing and communications at ESPM, São Paulo (1990–94); filmmaking at NYU (2005–06); Harvard Business School's Owner/President Management programme (2018–20).
+- **Early career:** started in advertising in Brazil, then worked four years in Europe and eight in the US before going home.
+- **Ogilvy Brazil, chief creative officer (around 2007–2014):** met Gastón Bigio, then Ogilvy's regional creative director for Latin America. Ogilvy Brazil became Cannes Lions Agency of the Year in 2013, helped by Dove "Real Beauty Sketches", Latin America's first Titanium Grand Prix.
+- **DAVID (co-founded 2011):** with Bigio and CEO Fernando Musa, an independent creative unit within Ogilvy/WPP, named after David Ogilvy. Offices in São Paulo, Buenos Aires and Miami, with about 150 people. Adweek Breakthrough Agency of the Year and Ad Age A-List Innovator Agency of the Year in 2017. Ramos and Bigio won seven Cannes Grand Prix together.
+- **Teaching:** taught a class called "Pop Culture Engineering" at Miami Ad School (2017–19).
+- **GUT (co-founded April 2018):** see the GUT case study above. In 2018 he told LBB that DAVID "wasn't mine… it's a WPP company", that he'd go a year without salary to fund GUT, and that he had "never been so uncomfortable… never been happier". GUT's logo of spiral intestines was designed by Sagmeister & Walsh.
+- **Today:** co-founder and creative chairman of GUT, based in Miami, and on the board of The One Club for Creativity (since 2023). He has appeared on Adweek's Creative 100 and Ad Age's Creativity 50.
+
+### Signature work
+
+| Year | Work | Agency | The idea |
+|---|---|---|---|
+| 2013 | Dove "Real Beauty Sketches" | Ogilvy Brazil | A forensic sketch artist draws women first from their own description, then from a stranger's; the stranger's portrait is kinder. Titanium Grand Prix. Ramos calls it the turning point of his career: when the client asked if it would work, he said he didn't know, and that the only way to find out was to do it |
+| 2014 | Burger King "Proud Whopper" | DAVID | A Whopper in a rainbow wrapper, sold at San Francisco Pride, with the message "We are all the same inside" printed inside |
+| 2016 | MACMA "#Manboobs4Boobs" | DAVID | Breast self-examination taught using a man's chest, which got around social media rules banning female nipples. In his words, a cheap idea that "hacked the system" |
+| 2017 | Burger King "Burning Stores" | DAVID | Photos of real Burger King restaurants on fire, turned into ads for flame-grilling |
+| 2017 | Burger King "Google Home of the Whopper" | DAVID | A TV ad that asks "OK Google, what is the Whopper burger?" to trigger viewers' smart speakers |
+| 2017 | Heinz "Pass the Heinz" | DAVID | Ran the ketchup ads Don Draper pitched in *Mad Men*, decades later |
+| — | Heinz "Wiener Stampede"; Budweiser "United We Stand" | DAVID | Two Super Bowl commercials |
+| 2018 onwards | GUT's work for Mercado Libre, Popeyes, Stella Artois, Tim Hortons and others | GUT | See the GUT case study above |
+
+### What he believes
+- **Be an ad nerd.** Study the history of advertising the way an artist studies art history; he cites Sir John Hegarty on this. Taste, "knowing the difference between good and great", is everything, and you build it by immersing yourself every day.
+- **Hack the system.** Many of his best ideas go around the rules: Manboobs beat a nipple ban, and Google Home of the Whopper used viewers' own devices. A simple, cheap idea can beat a big budget.
+- **Courage, transparency, intuition.** "Safe work doesn't move anyone. And if it doesn't move people, it doesn't work." Be radically honest: "Great work comes from truth, not from politeness." And trust intuition: "Data is nothing without guts… a beautiful tango between data and intuition."
+- **Your gut whispers.** He calls the gut a "second brain" that doesn't shout, so you have to stop and listen to it.
+- **There's only one Real Beauty Sketches.** After it, clients asked for "their own". His answer: there's no formula, and a brand should never jump on a cause because it's trendy. The idea has to be true to the brand's positioning and values.
+- **Four things that matter:** ambition (a clear north star), obsession (pick one thing and obsess about it), reputation (built only by consistently doing great work) and relationships (built around great work).
+- **Fight for the idea.** His personal motto is Jean-Claude Van Damme's "No retreat, no surrender"; GUT's version is "No gut, no glory". "Great ideas are fragile. It's easy for them to get diluted."
+- **People first, work second, clients third.**
+- **Agencies need positioning too.** In The One Club's "A Creative Perspective" video he sets out eight principles, starting from the point that agencies are so busy positioning clients they forget to position themselves.
+- **Discipline outside work.** He used to spend every Monday writing something other than advertising, at the same bar, table and drink.
+- **On the future:** he expects agencies and production companies to merge, pay to be linked to ideas and results (including IP and residuals), and AI to become "just another tool". He thinks human intuition will be the most valuable skill.
+
+### How PKAGENCY should use him
+- When a brief needs bravery, ask what the "hack" is: which rule, format or habit could the idea go around?
+- Before using a cause or social message, check it's true to the brand. If it isn't, find another idea.
+- Present a brave idea honestly, as he did with Dove: give the reasons it should work, admit the uncertainty, and say what the test is.
+- For a listening bar: hack the format. For example, a "playlist" ad that's only the album's running time and a door number, or a poster that turns off the moment you raise your voice.
 
 ## 📕 The Copy Book Writers — How They Work
 
